@@ -101,3 +101,18 @@ https://tools.ietf.org/html/rfc6749#section-3.2
 >    clear-text credentials (in the HTTP request and response), the
 >    authorization server MUST require the use of TLS as described in
 >    Section 1.6 when sending requests to the token endpoint.
+
+**Authorization Request and Response**
+https://tools.ietf.org/html/rfc6749#section-4.3.1
+
+>    The method through which the client obtains the resource owner
+>    credentials is beyond the scope of this specification.  The client
+>    MUST discard the credentials once an access token has been obtained.
+
+**Access Token Response**
+https://tools.ietf.org/html/rfc6749#section-4.3.2
+
+>    The authorization server MUST protect endpoints utilizing the resource owner's
+>    password against
+>    brute force attacks (e.g., using rate-limitation or generating
+>    alerts).
