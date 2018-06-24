@@ -1,4 +1,4 @@
-Base on the RFC : https://tools.ietf.org/html/rfc6819#section-5
+Based on the RFC : https://tools.ietf.org/html/rfc6819#section-5
 
 **Ensure Confidentiality of Requests**
 
